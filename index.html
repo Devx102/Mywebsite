@@ -1,0 +1,347 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="output.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="">
+    <!--NAVBAR-->
+    <nav class="bg-white p-6 fixed z-20 w-full">
+      <!---->
+      <div class="flex justify-around">
+        <img src="/images/logo.svg" class="h-7" alt=" business logo">
+        <img src="/images/icon-hamburger.svg" class="block md:hidden lg:hidden" alt="nav icon">
+
+        <!-- nav stuffs-->
+
+        <div class="hidden md:flex md:gap-3 text-gray-400  ">
+          <a href="#" class="hover:border-b-2 border-green-500">Home</a>
+          <a href="page.html" class="hover:border-b-2 border-green-500">About</a>
+          <a href="contact.html" class="hover:border-b-2 border-green-500">Contact</a>
+          <a href="info.html" class="hover:border-b-2 border-green-500">Info</a>
+        </div>
+
+        <!--REQUEST BUTTON-->
+
+        <button class="hidden md:block px-5 py-2.5 bg-green-300 rounded-3xl "> Request Invite</button>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+
+  <!-- HERO SECTION -->
+
+  <main class="flex flex-col justify-center items-center md:py-10 md:overflow-hidden">
+
+
+    <!-- HERO SECTION /# MANUAL POSITIONING -->
+
+
+    <section class="pb-4 relative md:-right-[6rem] lg:-right-[14rem] ">
+
+
+      <!--FLEX POSITIONING CONTAINER-->
+
+
+      <div class=" flex flex-col items-center justify-center md:flex-row-reverse md:overflow-hidden  lg:gap-2">
+
+        <!--IMAGES CONTAINER-->
+
+        <div>
+
+          <!--BACKGROUND IMAGE FOR MOBILE SCREEN-->
+
+          <div class="relative  md:hidden">
+
+            <img src="/images/bg-intro-mobile.svg" alt="" class="w-[30rem]">
+
+          </div>
+
+
+          <!--BACKGROUNG IMAGE FOR DESTOP SCREEN-->
+
+
+          <div class="hidden md:block relative lg:-top-[4rem] md:-right-[2rem] lg:right-0 md:w-[30rem] lg:w-[66rem] ">
+
+            <img src="/images/bg-intro-desktop.svg" alt="" class="md:w-[30rem]  lg:w-[60rem]">
+
+          </div>
+
+          <!--MOBILE PHONE IMAGE FOR BOTH MOBILE AND DESKTOP SCREEN-->
+
+          <img src="/images/image-mockups.png" alt=""
+            class="absolute z-10 -top-7 lg:right-[9rem] md:right-[1rem] md:w-[22rem] lg:w-[43rem]">
+
+        </div>
+
+        <!--HERO SECTION TEXT CONTAINER-->
+
+
+        <div class="flex flex-col gap-4 justify-center items-center md:items-start md:w-[25rem] lg:w-[29rem]">
+
+          <h1 class="text-[2rem] lg:text-5xl">Next generation<br>digital banking</h1>
+          <p class="lg:text-xl md:text-left">Take your financial life online.Your Easybank<br
+              class="md:hidden">account<br class="hidden md:block">will be one-stop-shop for spending,<br
+              class="md:hidden">saving,<br class="hidden md:block">budgeting,investing and much more.</p>
+
+          <!--HERO SECTION BUTTON-->
+
+          <button class="  px-5 py-2.5 bg-green-300 rounded-3xl "> Request Invite</button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!--2ND SEC  IN THE MAIN CONTAINER /N01 CENTERING CONTAINER-->
+
+    <section class="flex flex-col items-center bg-gray-200 w-full py-[5rem]">
+
+
+      <!--NO1 CENTERING CONTAINER-->
+
+
+      <div class="flex flex-col gap-6 md:justify-center">
+
+        <!--SEC2 TEXT CONTAINER-->
+
+        <div class=" flex flex-col gap-4 items-center md:items-start md:justify-start ">
+
+          <h1 class="text-4xl text-center md:text-left md:text-5xl lg:">Why choose <br> Easybank?</h1>
+          <p class="text-center md:text-left text-gray-400">we leverage Open Bank to turn your bank <br
+              class=" block lg:hidden"> account Into your financial hub <br class=" hidden lg:block"> Control your <br
+              class="md:hidden">finances like never before</p>
+        </div>
+
+        <!--ICON DIV CONTAINERS-->
+
+        <div
+          class="flex flex-col gap-4 lg:flex lg:flex-row md:grid md:gap-y-10 md:gap-4 md:grid-cols-2  place-content-center">
+
+          <!--ICON CONTAINER 1-->
+
+          <div class="flex gap-3 justify-center items-center flex-col lg:items-start">
+
+            <img src="/images/icon-onboarding.svg" alt="" class="md:w-[5rem]">
+
+            <h1 class="text-4xl lg:text-3xl">Online Banking</h1>
+            <p class="text-gray-400 text-center lg:text-left lg:items-start lg:text-[15px]">Our mobile and web
+              application allow <br>you to keep track of your <br>finances wherever you are <br>in the world</p>
+
+          </div>
+
+          <!--ICON CONTAINER 2-->
+
+          <div class="flex gap-3 justify-center items-center flex-col lg:items-start">
+
+            <img src="/images/icon-budgeting.svg" alt="" class="md:w-[5rem]">
+
+            <h1 class="text-4xl lg:text-3xl">Online Banking</h1>
+            <p class="text-gray-400 text-center lg:text-left lg:items-start lg:text-[15px]">Our mobile and web
+              application allow <br>you to keep track of your <br>finances wherever you are <br>in the world</p>
+
+          </div>
+
+          <!--ICON CONTAINER 3-->
+
+          <div class="flex gap-3 justify-center items-center flex-col lg:items-start">
+
+            <img src="/images/icon-api.svg" alt="" class="md:w-[5rem]">
+
+            <h1 class="text-4xl lg:text-3xl">Online Banking</h1>
+            <p class="text-gray-400 text-center lg:text-left lg:text-[15px]">Our mobile and web application allow
+              <br>you to keep track of your <br>finances wherever you are <br>in the world
+            </p>
+
+          </div>
+
+          <!--ICON CONTAINER 4-->
+
+
+          <div class="flex gap-3 justify-center items-center flex-col lg:items-start">
+
+            <img src="/images/icon-online.svg" alt="" class="md:w-[5rem]">
+
+            <h1 class="text-4xl lg:text-3xl">Online Banking</h1>
+            <p class="text-gray-400 text-center lg:text-left lg:items-start lg:text-[15px]">Our mobile and web
+              application allow <br>you to keep track of your <br>finances wherever you are <br>in the world</p>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!--3RD SEC IN THE MAIN CONTAINER -->
+
+
+    <section class="py-[6rem] flex flex-col gap-7">
+
+      <!--3RD SEC TEXT CONTAINER-->
+
+      <div class="flex text-4xl items-center justify-center  md:text-5xl md:items-start md:justify-start ">
+
+        <h1>Latest Articles</h1>
+
+      </div>
+
+      <!--SEC3 DIV IMAGES &TEXT CONTAINER-->
+
+      <div
+        class="grid lg:gap-4 md:grid-cols-2 gap-10 lg:grid-cols-4 place-items-center max-w-screen-xl mx-auto md:gap-x-6 md:gap-y-6">
+
+        <!--DIV 1 IMAGES &TEXT CONTAINER-->
+
+        <figure class="bg-white shadow-lg w-[22rem]  md:w-[17rem] rounded-[6px] overflow-hidden ">
+
+          <img src="/images/image-currency.jpg" alt="" class="md:w-full md:h-[11rem] lg:h-[11rem]">
+
+          <div class="flex flex-col gap-4 py-2 md:pt-8 lg:pt-8 px-2">
+            <p class="text-gray-500 font-bold hover:text-gray-400">By Claire Robinson</p>
+            <h1 class="font-bold">Receive money in any <br class="hidden md:block">currency with <br
+                class="md:hidden">no fees</h1>
+            <p class="text-gray-400">The world is getting smaller <br class="hidden md:block">and were <br
+                class="md:hidden">getting more mobile. <br class="hidden md:block">So why shoulld you be <br
+                class="md:hidden">forced to <br class="hidden md:block">only receive money in a single...</p>
+          </div>
+
+        </figure>
+
+        <!--DIV 2 IMAGES &TEXT CONTAINER-->
+
+        <figure class="bg-white w-[22rem] md:w-[17rem] shadow-lg rounded-[5px] overflow-hidden">
+
+          <img src="/images/image-confetti.jpg" alt="" class=" md:w-[18rem]">
+
+          <div class="flex flex-col gap-4 py-5 px-2">
+            <p class="text-gray-500 font-bold hover:text-gray-400">By Claire Robinson</p>
+            <h1 class="font-bold">Receive money in any <br class="hidden md:block">currency with <br
+                class="md:hidden">no fees</h1>
+            <p class="text-gray-400">The world is getting smaller <br class="hidden md:block">and were <br
+                class="md:hidden">getting more mobile. <br class="hidden md:block">So why shoulld you be <br
+                class="md:hidden">forced to <br class="hidden md:block">only receive money in a single...</p>
+
+          </div>
+
+        </figure>
+
+        <!--DIV 3 IMAGES &TEXT CONTAINER-->
+
+        <figure class="bg-white w-[22rem] md:w-[17rem] shadow-lg rounded-[5px] overflow-hidden">
+
+          <img src="/images/image-plane.jpg" alt="" class=" md:w-full">
+
+          <div class="flex flex-col gap-4 py-5 px-2">
+            <p class="text-gray-500 font-bold hover:text-gray-400">By Claire Robinson</p>
+            <h1 class="font-bold">Receive money in any <br class="hidden md:block">currency with <br
+                class="md:hidden">no fees</h1>
+            <p class="text-gray-400">The world is getting smaller <br class="hidden md:block">and were <br
+                class="md:hidden">getting more mobile. <br class="hidden md:block">So why shoulld you be <br
+                class="md:hidden">forced to <br class="hidden md:block">only receive money in a single...</p>
+
+          </div>
+
+        </figure>
+
+        <!--DIV 4 IMAGES &TEXT CONTAINER-->
+
+        <figure class="bg-white w-[22rem] md:w-[17rem] shadow-lg rounded-[5px] overflow-hidden">
+
+          <img src="/images/image-restaurant.jpg" alt="" class=" md:w-full">
+
+          <div class="flex flex-col gap-4 py-5 px-2">
+            <p class="text-gray-500 font-bold hover:text-gray-400">By Claire Robinson</p>
+            <h1 class="font-bold">Receive money in any <br class="hidden md:block">currency with <br
+                class="md:hidden">no fees</h1>
+            <p class="text-gray-400">The world is getting smaller <br class="hidden md:block">and were <br
+                class="md:hidden">getting more mobile. <br class="hidden md:block">So why shoulld you be <br
+                class="md:hidden">forced to <br class="hidden md:block">only receive money in a single...</p>
+
+          </div>
+
+        </figure>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!--FOOTER CONTAINER-->
+
+  <footer class="bg-blue-950 ">
+
+    <!--IMAGES, TEXT,BUTTON & ICONS CONTAINER 1-->
+
+    <section class=" py-[5rem] flex flex-col md:flex-row justify-around">
+
+      <!--ICONS + TEXT-->
+
+      <div class=" flex flex-col md:flex-row md:flex md:gap-[5rem] items-center justify-center">
+
+
+        <div class=" flex flex-col gap-[5rem] items-center">
+          <img src="/images/logo.svg" alt="company logo" class="w-[9rem]">
+
+          <div class="flex flex-row gap-3 ">
+            <img src="/images/icon-facebook.svg" alt="facebook icon" class=" w-[20px]">
+            <img src="/images/icon-instagram.svg" alt="instagram icon" class="w-[20px]">
+            <img src="/images/icon-pinterest.svg" alt="pinterrest icon" class="w-[20px]">
+            <img src="/images/icon-twitter.svg" alt="twitter icon" class="w-[20px]">
+          </div>
+
+        </div>
+
+        <div class="text-[17px] text-gray-400 flex flex-col gap-3 items-center">
+
+          <a href="page.html" class="hover:text-white">About Us</a>
+          <a href="contact.html" class="hover:text-white">Contact Us</a>
+          <p class="hover:text-white">Blog</p>
+
+
+        </div>
+
+        <div class="text-[17px] text-gray-400 flex flex-col gap-3 items-center">
+
+          <p class="hover:text-white">Careers</p>
+          <p class="hover:text-white">Support</p>
+       <a href="info.html" class="hover:text-white">Privacy Policy</a>
+
+        </div>
+
+      </div>
+
+      <!--BUTTON & TEXT CONTAINER-->
+
+
+      <div class="flex flex-col gap-10 items-center">
+
+        <button class="  px-5 py-2.5 bg-green-300 rounded-3xl "> Request Invite</button>
+        <p class="text-gray-400">@Easy Bank,All Rights Reserve.</p>
+
+      </div>
+
+    </section>
+
+
+  </footer>
+
+</body>
+
+</html>
